@@ -1,3 +1,17 @@
-Description:
-This project is a simple and interactive sorting visualizer built to demonstrate how various sorting algorithms (like Bubble Sort, Merge Sort, Quick Sort, etc.) work. It provides a real-time visual representation of how data is being sorted, making it easier to understand sorting techniques and their behavior.
-![image](https://github.com/user-attachments/assets/3e19dec5-31d7-4c61-a237-f1cf0c430aca)
+# Sorting Visualizer
+
+A **React-based Sorting Visualizer** that demonstrates various sorting algorithms in real-time with **pause, stop, and speed control**. Each sorting algorithm is modularized into its own file for easy maintenance and scalability.
+
+---
+
+## Features
+
+- Visualize **Bubble Sort, Selection Sort, Insertion Sort, Merge Sort, Quick Sort, Heap Sort**.
+- **Generate new random arrays** of different sizes.
+- **Adjust speed** of visualization.
+- **Pause, Resume, and Stop** sorting at any time.
+- **Highlight compared elements** with different colors during sorting.
+- Modular code structure for easy extension and readability.
+
+---
+<img width="1297" height="881" alt="image" src="https://github.com/user-attachments/assets/d7ac3b0f-888e-4623-9412-e6d865d2c0f1" />
